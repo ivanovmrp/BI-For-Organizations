@@ -1,0 +1,16 @@
+.venv/
+__pycache__/
+*.py[cod]
+
+# Local secrets
+config.json
+.env
+.env.*
+
+# Generated/intermediate artifacts
+processed_texts.pkl
+Capstone_Dmitry_Ivanov_export.html
+Capstone_Dmitry_Ivanov.zip
+
+# Jupyter runtime noise
+.ipynb_checkpoints/

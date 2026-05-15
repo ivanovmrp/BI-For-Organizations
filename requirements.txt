@@ -1,0 +1,14 @@
+openai
+langchain-classic
+langchain-community
+langchain-openai
+pandas
+numpy
+matplotlib
+seaborn
+streamlit
+pypdf
+faiss-cpu
+wikipedia
+beautifulsoup4
+tiktoken
